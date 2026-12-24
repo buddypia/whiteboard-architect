@@ -1,5 +1,7 @@
 # Whiteboard Architect
 
+> **Status:** Archived hackathon entry, no longer maintained. The Gemini preview models it was built on have been retired, so it does not run as is.
+
 > Real-time AI architecture reviewer powered by Gemini Live API
 
 **Category**: Live Agents | **Hackathon**: [Gemini Live Agent Challenge](https://geminiliveagentchallenge.devpost.com/)
